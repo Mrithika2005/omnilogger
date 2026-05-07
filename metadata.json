@@ -1,0 +1,6 @@
+{
+  "name": "Omnilog System",
+  "description": "A comprehensive logging system with automatic interception across all application layers, storing telemetry in Firestore for real-time observability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
